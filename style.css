@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+#container {
+  width: 100%;
+}
+
+#text {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+#slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0; /* empieza invisible */
+  transition: opacity 1.5s ease;
+}
+
+#slide.show {
+  opacity: 1; /* cuando agreguemos show, aparece */
+}
+
+#slide img {
+  max-width: 80%;
+  max-height: 60vh;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+
+#phrase {
+  font-size: 1.4rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.fade {
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+#lyrics {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: white;
+  text-align: center;
+  max-width: 80%;
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none; /* para que no interfiera con clicks */
+  text-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
