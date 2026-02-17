@@ -27,14 +27,14 @@ function clearText(callback) {
 
 // --- SLIDES DE FOTOS ---
 const slides = [
-  { img: "Img-1 (1).jpeg", text: "Esto fue en agosto del 2025❤️." },
-  { img: "Img-1 (2).jpeg", text: "Cuando me cantaste una canción😭​​❤️​." },
+  { img: "Img-1 (1).jpeg", text: "Esto fue en agosto del 2025❤️" },
+  { img: "Img-1 (2).jpeg", text: "Cuando me cantaste una canción😭​​❤️" },
   { img: "Img-1 (3).jpeg", text: "Este fue en el 15 de Valeria​​​🙊​❤️​​​​" },
-  { img: "Img-1 (4).jpeg", text: "Gracias por elegirme siempre❤️." },
-  { img: "Img-1 (5).jpeg", text: "Incluso en los dias dificiles❤️." },
-  { img: "Img-1 (6).jpeg", text: "Yo tambien te elijo todos los dias❤️." },
-  { img: "Img-1 (11).jpeg", text: "Por muchos meses más juntitos🥺​❤️​." },
-  { img: "Img-1 (13).jpeg", text: "Te amo mucho mi muffins de chocolate​❤️​​." },
+  { img: "Img-1 (4).jpeg", text: "Gracias por elegirme siempre❤️" },
+  { img: "Img-1 (5).jpeg", text: "Incluso en los dias dificiles❤️" },
+  { img: "Img-1 (6).jpeg", text: "Yo tambien te elijo todos los dias❤️" },
+  { img: "Img-1 (11).jpeg", text: "Por muchos meses más juntitos🥺​❤️​" },
+  { img: "Img-1 (13).jpeg", text: "Te amo mucho mi muffins de chocolate​❤️​​" },
 ];
 
 function showSlides(index = 0) {
